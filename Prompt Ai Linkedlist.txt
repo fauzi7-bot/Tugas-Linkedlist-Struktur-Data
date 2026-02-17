@@ -1,0 +1,22 @@
+Tools AI yang digunakan:
+Claude.Ai
+
+Prompt yang digunakan:
+
+"Buat program Java dan Python menggunakan struktur data Singly LinkedList
+untuk menyimpan data mahasiswa (nim dan nama).
+Program harus memiliki menu:
+1. Insert at beginning
+2. Insert at given position (1 sampai count+1)
+3. Insert at end
+4. Delete from beginning
+5. Delete given position (1 sampai count)
+6. Delete from end
+7. Delete first occurrence berdasarkan nim
+8. Show data
+9. Exit
+
+Ketentuan:
+- Tidak boleh menggunakan library LinkedList bawaan.
+- Gunakan variabel count yang bertambah saat insert dan berkurang saat delete.
+- Buat program berbasis menu."
